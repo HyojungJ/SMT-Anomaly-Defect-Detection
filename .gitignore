@@ -1,2 +1,9 @@
 # datasets
 data/
+
+# 확인용으로 생성한 결과물
+review/
+
+# Python
+__pycache__/
+*.pyc
